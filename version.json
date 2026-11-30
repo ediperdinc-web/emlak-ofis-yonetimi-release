@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.1.7",
+  "latest_version": "1.1.8",
   "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/latest/download/EmlakYonetim_Kurulum.exe",
-  "release_notes": "• Fotoğrafı olmayan ilanlarda düzenleme ekranından fotoğraf ekleme/kaydetme düzeltildi.\n• Güncelleme penceresinin ana ekranın önünde açılması ve yeniden başlatma kararlılığı iyileştirildi.\n• Fiyat Analizi ve emsal karşılaştırma ekranları güncellendi."
+  "release_notes": "• Fotoğrafı olmayan ilanlarda düzenleme ekranından fotoğraf ekleme ve kaydetme düzeltildi.\n• Güncelleme penceresinin ana ekranın önünde ve odaklı açılması sağlandı.\n• Güncelleme sonrası eski sürümün kapatılması ve yeniden başlatma yolu iyileştirildi."
 }
