@@ -1,5 +1,5 @@
 {
   "version": "1.2.2",
   "release_notes": "• Telefondan karekod (QR) okutarak 5G / 4.5G ve Wi-Fi üzerinden anında ilan fotoğrafı yükleme (yeni ilan eklerken ve ilan detayında)\n• Lisans ekranı, kullanıcı düzenleme penceresi ve üst sekme ölçeklendirme iyileştirmeleri\n• Uygulama içi otomatik güncelleme kararlılık düzeltmesi",
-  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/download/v1.2.2/EmlakOfisYonetim_Setup_v1.2.2.exe"
+  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/blob/main/EmlakYonetim_Kurulum.exe"
 }
