@@ -1,5 +1,5 @@
 {
-  "latest_version": "1.2.2",
+  "latest_version": "1.2.3",
   "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/latest/download/EmlakYonetim_Kurulum.exe",
-  "release_notes": "• Telefondan karekod (QR) okutarak 5G / 4.5G ve Wi-Fi üzerinden anında ilan fotoğrafı yükleme\n• Lisans ekranı, kullanıcı düzenleme penceresi ve üst sekme ölçeklendirme iyileştirmeleri\n• Uygulama içi otomatik güncelleme kararlılık düzeltmesi"
+  "release_notes": "• Telefondan karekod (QR) okutarak 5G / 4.5G ve Wi-Fi üzerinden anında ilan fotoğrafı yükleme (yeni ilan eklerken ve ilan detayında)\n• Portföy detay penceresinde kaydetme ve fotoğraf silme sonrası pencerenin önde kalması sağlandı\n• Lisans ekranı, kullanıcı düzenleme penceresi ve üst sekme ölçeklendirme iyileştirmeleri\n• Uygulama içi otomatik güncelleme kararlılık düzeltmesi"
 }
