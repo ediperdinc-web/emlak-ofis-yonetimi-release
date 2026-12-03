@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.2.5",
+  "latest_version": "1.2.6",
   "release_date": "2026-12-03",
-  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/download/v1.2.5/EmlakYonetim_Kurulum.exe",
-  "release_notes": "• Lisans ve makine kimliği altyapısı güncellendi: Anakart ve işlemci tabanlı kalıcı donanım kimliği eklendi (format sonrası makine kodu değişmez).\n• Mevcut kullanıcıların lisans ve deneme sürelerinin kesintisiz yeni donanım koduna aktarılması sağlandı.",
+  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/download/v1.2.6/EmlakYonetim_Kurulum.exe",
+  "release_notes": "• Telefondan Karekod (QR) ile Hızlı Fotoğraf Aktarımı: İlan ekleme ve düzenleme ekranlarında oluşan karekodu telefon kamerasıyla okutarak, kablo veya WhatsApp aktarımına gerek kalmadan galerideki ya da anlık çekilen fotoğrafları doğrudan ilana yükleyebilirsiniz.\n• Müşteri talebi ekleme, düzenleme ve yeni talep açma ekranlarına İşlem Tipi (Satılık / Kiralık) ve Emlak Tipi (Konut / Arsa / İşyeri / Villa) seçenekleri eklendi.\n• Müşteri / Talep Havuzu tablosuna İşlem ve Emlak Tipi sütunları ile hızlı filtreleme eklendi.\n• Akıllı Eşleşme motoru güncellendi: Müşterinin aradığı Satılık/Kiralık, emlak tipi ve ilçe (örn. Şahinbey / Şehitkamil) kriterine uymayan ilanlar artık kesin olarak eleniyor.\n• Lisans ve makine kimliği altyapısı güçlendirildi: Anakart ve işlemci tabanlı kalıcı donanım kimliğine geçildi (format sonrası makine kodu değişmez ve mevcut lisanslar kesintisiz aktarılır).",
   "mandatory": false
 }
