@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.2.4",
+  "latest_version": "1.2.5",
   "release_date": "2026-12-03",
-  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/download/v1.2.4/EmlakYonetim_Kurulum.exe",
-  "release_notes": "• Müşteri talebi ekleme, düzenleme ve yeni talep açma ekranlarına İşlem Tipi (Satılık / Kiralık) ve Emlak Tipi (Konut / Arsa / İşyeri / Villa) seçenekleri eklendi.\n• Müşteri / Talep Havuzu tablosuna İşlem ve Emlak Tipi sütunları ile hızlı filtreleme eklendi.\n• Akıllı Eşleşme motoru güncellendi: Müşterinin aradığı Satılık/Kiralık ve emlak tipi kriterine uymayan ilanlar artık eleniyor.",
+  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/download/v1.2.5/EmlakYonetim_Kurulum.exe",
+  "release_notes": "• Lisans ve makine kimliği altyapısı güncellendi: Anakart ve işlemci tabanlı kalıcı donanım kimliği eklendi (format sonrası makine kodu değişmez).\n• Mevcut kullanıcıların lisans ve deneme sürelerinin kesintisiz yeni donanım koduna aktarılması sağlandı.",
   "mandatory": false
 }
