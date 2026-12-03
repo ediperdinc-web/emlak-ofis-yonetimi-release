@@ -1,5 +1,7 @@
 {
-  "latest_version": "1.2.3",
-  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/latest/download/EmlakYonetim_Kurulum.exe",
-  "release_notes": "• Telefondan karekod (QR) okutarak 5G / 4.5G ve Wi-Fi üzerinden anında ilan fotoğrafı yükleme (yeni ilan eklerken ve ilan detayında)\n• Portföy detay penceresinde kaydetme ve fotoğraf silme sonrası pencerenin önde kalması sağlandı\n• Lisans ekranı, kullanıcı düzenleme penceresi ve üst sekme ölçeklendirme iyileştirmeleri\n• Uygulama içi otomatik güncelleme kararlılık düzeltmesi"
+  "latest_version": "1.2.4",
+  "release_date": "2026-12-03",
+  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/download/v1.2.4/EmlakYonetim_Kurulum.exe",
+  "release_notes": "• Müşteri talebi ekleme, düzenleme ve yeni talep açma ekranlarına İşlem Tipi (Satılık / Kiralık) ve Emlak Tipi (Konut / Arsa / İşyeri / Villa) seçenekleri eklendi.\n• Müşteri / Talep Havuzu tablosuna İşlem ve Emlak Tipi sütunları ile hızlı filtreleme eklendi.\n• Akıllı Eşleşme motoru güncellendi: Müşterinin aradığı Satılık/Kiralık ve emlak tipi kriterine uymayan ilanlar artık eleniyor.",
+  "mandatory": false
 }
