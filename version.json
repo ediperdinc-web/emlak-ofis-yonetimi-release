@@ -1,12 +1,12 @@
 {
-  "version": "1.2.7",
+  "version": "1.2.8",
   "release_date": "2026-12-09",
-  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/download/v1.2.7/EmlakYonetim_Kurulum.exe",
+  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/download/v1.2.8/EmlakYonetim_Kurulum.exe",
   "mandatory": false,
   "notes": [
-    "Ortak Portföy Ağı üzerinden meslektaş ofislere davet gönderme ve ortaklık kurma özelliği eklendi.",
-    "Gelen ortaklık istekleri için gerçek zamanlı bildirim ve onay/ret ekranı eklendi.",
-    "Mevcut ortaklıkları sonlandırma ve ortak ağ listesini önbellekten hızlı yükleme altyapısı geliştirildi.",
-    "Uçtan uca şifreli (E2EE / AES-GCM) veri senkronizasyonu ve performans iyileştirmeleri yapıldı."
+    "Sürüm 1.2.8 güncelleme paketi ve kurulum akışı güncellendi.",
+    "Ortak Portföy Ağı üzerinden meslektaş ofislere davet gönderme ve ortaklık kurma özelliği geliştirildi.",
+    "Gelen ortaklık istekleri için gerçek zamanlı bildirim ve onay/ret akışı iyileştirildi.",
+    "Uçtan uca şifreli (E2EE / AES-GCM) veri senkronizasyonu ve performans düzenlemeleri yapıldı."
   ]
 }
