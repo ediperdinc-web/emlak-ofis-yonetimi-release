@@ -6,7 +6,7 @@
   "mandatory": false,
   "release_notes": "⚠️ ÖNEMLİ: Otomatik kurulum başlamazsa güncel sürümü buradan tek tıkla indirip kurabilirsiniz (verileriniz silinmez):\n👉 https://SIZIN-INDIR-ADRESINIZ/indir\n\n• Sürüm 1.2.8 güncelleme paketi ve otomatik kurulum akışı yenilendi.\n• Ortak Portföy Ağı üzerinden meslektaş ofislere davet gönderme ve ortaklık kurma özelliği geliştirildi.\n• Gelen ortaklık istekleri için gerçek zamanlı bildirim ve onay/ret akışı iyileştirildi.\n• Uçtan uca şifreli (E2EE / AES-GCM) veri senkronizasyonu ve performans düzenlemeleri yapıldı.",
   "notes": [
-    "Otomatik kurulum başlamazsa https://SIZIN-INDIR-ADRESINIZ/indir adresinden tek tıkla indirip kurabilirsiniz (verileriniz silinmez).",
+    "Otomatik kurulum başlamazsa https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/download/v1.2.8/EmlakYonetim_Kurulum.exe adresinden tek tıkla indirip kurabilirsiniz (verileriniz silinmez).",
     "Sürüm 1.2.8 güncelleme paketi ve otomatik kurulum akışı yenilendi.",
     "Ortak Portföy Ağı üzerinden meslektaş ofislere davet gönderme ve ortaklık kurma özelliği geliştirildi.",
     "Gelen ortaklık istekleri için gerçek zamanlı bildirim ve onay/ret akışı iyileştirildi.",
