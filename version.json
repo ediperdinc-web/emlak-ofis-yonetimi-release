@@ -1,14 +1,6 @@
-## 🚀 Emlak Ofis Yönetim Sistemi v1.2.9 Yenilikleri
-
-Bu sürümde **e-Devlet EİDS Yetki Belgesi doğrulama**, **otomatik geçerlilik tarihi okuma** ve **KVKK / kapalı devre ortak ağ güvenliği** iyileştirmeleri devreye alınmıştır.
-
-### ✨ Öne Çıkan Yenilikler
-* **Zorunlu EİDS Yetki Belgesi Yükleme ve Doğrulama:** Yeni portföy eklerken *e-Devlet EİDS Yetki Belgesi Alındı* seçeneği işaretlendiğinde PDF veya görsel formatında geçerli yetki belgesi yüklenmesi zorunlu hâle getirildi. Geçersiz veya süresi dolmuş belgeler otomatik olarak engellenir.
-* **Otomatik Yetki Bitiş Tarihi Okuma (PDF & OCR):** Yüklenen EİDS yetki belgesinin metin katmanı veya görsel içeriği taranarak **Yetki Bitiş / Geçerlilik Tarihi** alanına otomatik olarak aktarılır.
-* **Tek Seferlik Ofis İşletme Belgesi Kontrolü:** Ortak portföy ağına ve EİDS işlemlerine geçişte ofisin taşınmaz ticareti yetki belgesi doğrulaması tek seferlik olarak tanımlanır.
-* **KVKK & Denetim Kaydı (Audit Log) İyileştirmeleri:** Portföy ve müşteri kayıtlarında KVKK açık rıza onayı ve işlem geçmişi kayıtları güçlendirildi.
-* **Gelişmiş Tam Yedekleme (.ZIP):** Yedekleme ve geri yükleme paketlerine veritabanı ve ilan fotoğraflarının yanı sıra yerel `eids_docs` EİDS belge arşivi de dahil edildi.
-
-### ℹ️ Kurulum ve Güncelleme Notu
-* Mevcut kullanıcıların veritabanı, portföy, müşteri ve fotoğraf kayıtları güncelleme sırasında **korunur**.
-* Uygulama içindeki **Yeni Güncelleme Mevcut** bildiriminden veya aşağıdaki `EmlakYonetim_Kurulum.exe` dosyasını indirip çalıştırarak doğrudan **v1.2.9** sürümüne geçebilirsiniz.
+{
+  "version": "1.2.9",
+  "latest_version": "1.2.9",
+  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/raw/main/EmlakYonetim_Kurulum.exe",
+  "release_notes": "🚀 Emlak Ofis Yönetim Sistemi v1.2.9 Yenilikleri\n\n• Zorunlu EİDS Yetki Belgesi Yükleme ve Doğrulama: Yeni portföy eklerken e-Devlet EİDS Yetki Belgesi seçeneği işaretlendiğinde geçerli PDF veya görsel yüklenmesi zorunlu hale getirildi.\n• Otomatik Yetki Bitiş Tarihi Okuma (PDF & OCR): Yüklenen belgedeki Yetki Bitiş / Geçerlilik Tarihi otomatik olarak okunup ilgili alana aktarılır.\n• Tek Seferlik Ofis İşletme Belgesi Kontrolü: Ortak portföy ağı ve EİDS işlemlerinde ofis yetki belgesi doğrulaması eklendi.\n• KVKK & Denetim Kaydı (Audit Log) ve Yedekleme: KVKK onay kayıtları güçlendirildi ve eids_docs klasörü tam ZIP yedeklemeye dahil edildi."
+}
