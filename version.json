@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "latest_version": "1.3.0",
-  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/download/v1.3.0/EmlakYonetim_Kurulum.exe",
-  "release_notes": "🚀 Emlak Ofis Yönetim Sistemi v1.3.0 Yenilikleri\n\n• Zorunlu EİDS Yetki Belgesi Yükleme ve Doğrulama\n• Otomatik Yetki Bitiş Tarihi Okuma (PDF & OCR)\n• Tek Seferlik Ofis İşletme Belgesi Kontrolü\n• Otomatik Güncelleme Altyapısı İyileştirmesi"
+  "version": "1.3.1",
+  "latest_version": "1.3.1",
+  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/download/v1.3.1/EmlakYonetim_Kurulum.exe",
+  "release_notes": "🚀 Emlak Ofis Yönetim Sistemi v1.3.1 Yenilikleri\n\n• Rol bazlı mobil kasa görünürlüğü ve iletişim maskeleme\n• Mobil panelde çoklu fotoğraf galerisi ve yakınlaştırma (1x/2x/3x)\n• Fotoğraflarla Web Share / WhatsApp paylaşımı\n• Mobil & Ek PC erişim penceresinde güncel yetki açıklamaları"
 }
