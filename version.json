@@ -1,6 +1,19 @@
 {
-  "version": "1.3.1",
-  "latest_version": "1.3.1",
-  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/download/v1.3.1/EmlakYonetim_Kurulum.exe",
-  "release_notes": "🚀 Emlak Ofis Yönetim Sistemi v1.3.1 Yenilikleri\n\n• Rol bazlı mobil kasa görünürlüğü ve iletişim maskeleme\n• Mobil panelde çoklu fotoğraf galerisi ve yakınlaştırma (1x/2x/3x)\n• Fotoğraflarla Web Share / WhatsApp paylaşımı\n• Mobil & Ek PC erişim penceresinde güncel yetki açıklamaları"
+  "app_name": "Emlak Ofis Yönetim Sistemi",
+  "version": "1.3.2",
+  "version_code": 132,
+  "release_date": "2026-12-24",
+  "channel": "stable",
+  "min_supported_version": "1.3.0",
+  "installer_file": "EmlakYonetim_Kurulum.exe",
+  "relay": {
+    "default_url": "https://emlak-relay.ediperdinc.workers.dev",
+    "secondary_pc_flow": "lnk_one_time_token",
+    "token_ttl_hours": 24
+  },
+  "changelog": [
+    "Ek bilgisayar bağlantısı tek kullanımlık LNK_ token akışına (create-link-token / claim-link) geçirildi.",
+    "Yerel OfficeInfo kaydında is_secondary_pc kalıcılığı ve E2EE anahtar koruması iyileştirildi.",
+    "Inno Setup ve istemci sürüm bilgileri 1.3.2 olarak güncellendi."
+  ]
 }
