@@ -1,12 +1,12 @@
-const VERSION_INFO = {
-  version: "1.3.3",
-  releaseDate: "2026-12-25",
-  downloadUrl: "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/latest/download/EmlakYonetim_Kurulum.exe",
-  mandatory: false,
-  changelog: [
+{
+  "version": "1.3.3",
+  "release_date": "2026-12-25",
+  "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/latest/download/EmlakYonetim_Kurulum.exe",
+  "mandatory": false,
+  "changelog": [
     "İki bilgisayar arasında uçtan uca şifreli (E2EE) iki yönlü portföy ve müşteri eşitleme (vault_items pull/push) eklendi.",
     "Çakışma çözümü için Customer ve Portfolio modellerine updated_at zaman damgası ve otomatik veritabanı göç (migration) desteği eklendi.",
     "Silinen kayıtların diğer cihazlarda da eşzamanlı kaldırılması için tombstone (is_deleted) altyapısı eklendi.",
     "Uygulama giriş ve ana pencere başlık çubuğundaki eksik ikon sorunu resource_path ile giderildi."
   ]
-};
+}
