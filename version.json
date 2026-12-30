@@ -1,13 +1,16 @@
 {
-  "version": "1.4.2",
-  "release_date": "2026-12-29",
+  "version": "1.4.3",
+  "product": "Emlak Ofis Yönetim Sistemi",
+  "publisher": "Erdinç Uçar",
+  "executable": "EmlakOfisYonetim.exe",
+  "installer_filename": "EmlakYonetim_Kurulum.exe",
+  "release_date": "2026-12-30",
+  "relay_url": "https://emlak-relay.ediperdinc.workers.dev",
   "download_url": "https://github.com/ediperdinc-web/emlak-ofis-yonetimi-release/releases/latest/download/EmlakYonetim_Kurulum.exe",
-  "mandatory": false,
   "changelog": [
-    "İki bilgisayar arasında silinen ilanların geri gelmesini önleyen kalıcı HARD_DELETE tombstone senkronizasyonu eklendi.",
-    "Fotoğraf senkronizasyonu 10 adede çıkarıldı, çözünürlük 1280 px'e kadar yükseltildi ve çift JPEG sıkıştırması kaldırıldı.",
-    "Metin düzenlemelerinin yüksek çözünürlüklü yerel fotoğrafları ezmesi engellendi; eksik kat, EİDS ve paylaşım alanları eşitlemeye eklendi.",
-    "Ortak portföy ağı isteklerinde api_secret yetkilendirmesi ve mobil QR giriş ekranı düzeltildi.",
-    "Güncelleme kontrolündeki SSL ve Türkçe karakter sorunları giderildi."
+    "Mobil /app paneline harita konum linki alanı, GPS Al butonu, kartlarda Haritada Ac butonu ve WhatsApp konum paylaşımı eklendi.",
+    "utils/sync_worker.py içinde location_url alanının çift yönlü E2EE senkronizasyonu ve çakışan eşitleme kuyruğu (_RESYNC_REQUESTED) eklendi.",
+    "Karekod sunucusunda varsayılan bağlantı modu yerel Wi-Fi olarak ayarlandı.",
+    "Tüm bileşenler ve bulut köprüsü v1.4.3 sürümüne yükseltildi."
   ]
 }
